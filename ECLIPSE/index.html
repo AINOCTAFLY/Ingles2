@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>No Estés Triste</title>
+    <style>
+        /* Estilos Generales */
+        body {
+            background-color: #000; /* Fondo negro */
+            color: #d1d1d1; /* Color de texto gris claro */
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh; /* Ocupa toda la altura de la ventana */
+            margin: 0;
+            text-align: center;
+        }
+
+        /* Título Principal */
+        .titulo {
+            font-size: 5em;
+            font-weight: bold;
+            color: rgba(255, 255, 255, 0.2); /* Color gris muy transparente */
+            transition: color 0.5s ease-in-out; /* Transición para el efecto de JS */
+        }
+
+        /* Contenedor del Botón y Mensaje */
+        .contenido {
+            margin-top: 20px;
+        }
+
+        /* Mensaje Secundario */
+        .mensaje {
+            font-size: 1.5em;
+            margin-bottom: 20px;
+        }
+
+        /* Estilo del Botón */
+        .boton {
+            background-color: #3b82f6; /* Azul brillante */
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 1em;
+            font-weight: 600;
+            box-shadow: 0 4px 15px rgba(59, 130, 246, 0.4); /* Sombra azul */
+            transition: background-color 0.3s, transform 0.1s;
+        }
+
+        .boton:hover {
+            background-color: #2563eb; /* Azul más oscuro al pasar el ratón */
+        }
+
+        .boton:active {
+            transform: scale(0.98);
+        }
+
+        /* Pie de Página */
+        .footer {
+            position: absolute;
+            bottom: 20px;
+            font-size: 0.8em;
+            color: #555;
+        }
+
+        /* Clase de Animación con CSS */
+        .animado {
+            animation: fadeIn 1s forwards;
+            opacity: 0;
+        }
+
+        @keyframes fadeIn {
+            to {
+                opacity: 1;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1 id="titulo" class="titulo">H o l a Dulcesita!</h1>
+
+    <div class="contenido">
+        <p id="mensaje" class="mensaje">Ya no estés triste, En el fondo de tu corazon siempre estare ❤️🥰</p>
+        <button id="btnTriste" class="boton">Presiona para ya no estar triste!</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
